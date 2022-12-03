@@ -7,3 +7,7 @@ Illumina HumanMethylation450 BeadChip (450K) has been commonly used to investiga
 # 2. [The ENmix DNA methylation analysis pipeline for Illumina BeadChip](https://clinicalepigeneticsjournal.biomedcentral.com/articles/10.1186/s13148-021-01207-1#MOESM1)
 ### 2.1 Comparisons with seven other preprocessing pipelines. Of the eight pipelines we evaluated, ENmix and Noob performed the best, with higher methylation correlation, lower absolute difference, higher ICC and smaller deviations from true methylation levels.
 ![image](https://user-images.githubusercontent.com/28387630/205413014-7971f574-4473-439b-aed5-e31fba723b9e.png)
+
+# 3.[The Chip Analysis Methylation Pipeline (R package)](https://www.bioconductor.org/packages/devel/bioc/vignettes/ChAMP/inst/doc/ChAMP.html#section-epic-pipeline)
+### 3.1 EPIC pipeline
+ChAMP provides a friendly user interface for EPIC array analysis. Most functions are the same for both 450K array and EPIC array, the only difference lies in a parameter ‘arraytype’, used for some functions which require annotation files: you simply need to set this parameter to “EPIC”. In the ChAMP package, we created a simulation EPIC dataset (beta value only). The pipeline to analyse EPIC array is below:
