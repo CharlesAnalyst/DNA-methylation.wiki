@@ -9,6 +9,7 @@ Illumina HumanMethylation450 BeadChip (450K) has been commonly used to investiga
 ![image](https://user-images.githubusercontent.com/28387630/205413014-7971f574-4473-439b-aed5-e31fba723b9e.png)
 
 # 3.[The Chip Analysis Methylation Pipeline (ChAMP R package)](https://www.bioconductor.org/packages/devel/bioc/vignettes/ChAMP/inst/doc/ChAMP.html#section-epic-pipeline)
-### 3.1 While a number of other pipelines and packages for 450k or EPIC array analysis are available (including IMA,17 minfi,5 methylumi,18 RnBeads19 and wateRmelon20 ), ChAMP provides a more comprehensive and complete analysis pipeline from reading original data files to final tertiary analysis results, such as GSEA, which streamlines methylation array analysis for researchers.
+### 3.1 Comparison
+While a number of other pipelines and packages for 450k or EPIC array analysis are available (including IMA,17 minfi,5 methylumi,18 RnBeads19 and wateRmelon20 ), ChAMP provides a more comprehensive and complete analysis pipeline from reading original data files to final tertiary analysis results, such as GSEA, which streamlines methylation array analysis for researchers.
 ### 3.2 EPIC pipeline
 ChAMP provides a friendly user interface for EPIC array analysis. Most functions are the same for both 450K array and EPIC array, the only difference lies in a parameter ‘arraytype’, used for some functions which require annotation files: you simply need to set this parameter to “EPIC”. In the ChAMP package, we created a simulation EPIC dataset (beta value only). The pipeline to analyse EPIC array is below:
