@@ -1,0 +1,1 @@
+Illumina HumanMethylation450 BeadChip (450K) has been commonly used to investigate DNA methylation in human tissues. Recently, it has been replaced by Illumina HumanMethylationEPIC BeadChip (EPIC) covering over **850,000** CpGs distributed genome-wide.
