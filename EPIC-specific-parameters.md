@@ -1,9 +1,9 @@
-if (!requireNamespace("BiocManager", quietly=TRUE))
-  install.packages("BiocManager")
-BiocManager::install("ChAMP")
+###if (!requireNamespace("BiocManager", quietly=TRUE))
+###  install.packages("BiocManager")
+###BiocManager::install("ChAMP")
 
-library("doParallel")
-detectCores()
+###library("doParallel")
+###detectCores()
 
 library(ChAMP)
 
