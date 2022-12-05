@@ -5,7 +5,15 @@
 ## 1.4 in the pd file (Sample_Sheet.csv), Sample_Group means groups of phenotype want to be researched.
 
 # 2. Filtering Data
-
+## 2.1 ChAMP take any data matrix as input and do filtering on it.
+## 2.2 parameter "autoimpute" can conduct imputation on remain probes and remove NA.
+## 2.3 you can provide multiple types of data frames (beta matrix, M matrix, intensity matrix...) to filter on them at the same time, which will keep their compliance in future analysis.
+### 2.1.1 First filter is for probes with detection p-value (default > 0.01).
+### 2.1.2 Second, ChAMP will filter out probes with <3 beads in at least 5% of samples per probe.
+### 2.1.3 Third, ChAMP will by default filter out all non-CpG probes contained in your dataset.
+### 2.1.4 Fourth, by default ChAMP will filter all SNP-related probes.
+### 2.1.5 Fifth, by default setting, ChAMP will filter all multi-hit probes.
+### 2.1.6 Sixth, ChAMP will filter out all probes located in chromosome X and Y.
 
 # 3. Further quality control and exploratory analysis
 # 4. Normalization
