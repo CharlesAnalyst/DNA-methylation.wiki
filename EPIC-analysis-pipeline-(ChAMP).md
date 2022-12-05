@@ -22,6 +22,9 @@
 ## 3.4 5 interactive plot: mdsPlot, type-I&II densityPlot, sample beta distribution plot, dendrogram plot and top 1000 most variable CpG's heatmap.
 
 # 4. Normalization
+## 4.1 On Illumina beadarrays, probes come in two different designs (called type-I and type-II), with different hybridization chemistries, which means that probes from these two different designs will exhibit different distributions. This is a technical effect. In supervised analyses, this could cause a bias in the selection of type-I over type-II probes.
+## 4.2 ChAMP provides 4 methods to do type-II probe normalization: BMIQ, SWAN, PBC and FunctionalNormliazation. 
+
 # 5. SVD plot
 # 6. Batch Effect Correction
 # 7. Differential Methylation Probes
