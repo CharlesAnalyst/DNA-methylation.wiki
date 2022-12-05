@@ -19,6 +19,7 @@
 ## 3.1 mdsPlot (Multidimensional Scaling Plot):allows a visualization of the similarity of samples based on the top 1000 most variables probes amongst all samples.
 ## 3.2 density plot: the beta distributions for each sample. Users may use this figure to find samples which deviate significantly from others and which may not be of good quality.
 ## 3.3 dendrogram: the clustering plot for all samples.
+## 3.4 5 interactive plot: mdsPlot, type-I&II densityPlot, sample beta distribution plot, dendrogram plot and top 1000 most variable CpG's heatmap.
 
 # 4. Normalization
 # 5. SVD plot
