@@ -26,6 +26,9 @@
 ## 4.2 ChAMP provides 4 methods to do type-II probe normalization: BMIQ, SWAN, PBC and FunctionalNormliazation. 
 
 # 5. SVD plot
+## 5.1 The singular value decomposition method (SVD) implemented by Teschendorff for mathylation data is a powerful tool for assessing the number and nature of the significant components of variation in a dataset.
+## 5.2 Use Random Matrix Theory from isva package to detect numbers of latent variables. 
+
 # 6. Batch Effect Correction
 # 7. Differential Methylation Probes
 ## 7.1 DMPLGUI performance on numeric variable
