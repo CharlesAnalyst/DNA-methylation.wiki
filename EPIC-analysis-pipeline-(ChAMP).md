@@ -34,11 +34,21 @@
 ## 6.2 ComBat algorithm uses an empirical Bayes method to correct for technical variation.
 
 # 7. Differential Methylation Probes
+## 7.1 champ.DMP() function implements the limma package to calculate the p-value for differential methylation using a linear model.
 ## 7.1 DMPLGUI performance on numeric variable
 ## 7.2 Hydroxymethylation Analysis
+
+
 # 8. Differential Methylation Regions
+## 8.1 Differentially Methylated Regions (DMRs) are extended segments of the genome that show a quantitative alteration in DNA methylation levels between two groups.
+## 8.2 There are three DMR algorithms implemented within ChAMP: Bumphunter, ProbeLasso and DMRcate.
+
 # 9. Differential Methylation Blocks
+## 9.1 There may also be potential interest to identify Differentially Methylated Blocks (DMBs) 19. Here we provide a function to infer DMBs. In our Block-finder function, champ.Block() would firstly calculate small clusters (regions) on whole genome based on their locations on genome. Then for each cluster (region), its mean value and mean position would be calculated, thus you can assume that each region would be collapsed into a single unit. When we finding DMB, only single unit from open sea would be used to do clustering.
+
 # 10. Gene Set Enrichment Analysis
-## 10.1 Empirical Bayes GSEA method
+## 10.1  After previous steps, you may already get some significant DMPs or DMRs, thus you may want to know if genes involved in these significant DMPs or DMRs are enriched for specific biological terms or pathways. To achieve this analysis, you can use champ.GSEA() to do GSEA analysis.
+## 10.2 Empirical Bayes GSEA method
+
 # 11. Copy Number Variation
 # 12. Cell Type Heterogeneity
