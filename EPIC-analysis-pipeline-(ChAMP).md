@@ -30,6 +30,9 @@
 ## 5.2 Use Random Matrix Theory from isva package to detect numbers of latent variables. 
 
 # 6. Batch Effect Correction
+## 6.1 ComBat contained in the sva R package specifically defined in the ChAMP package to correct for batch effects.
+## 6.2 ComBat algorithm uses an empirical Bayes method to correct for technical variation.
+
 # 7. Differential Methylation Probes
 ## 7.1 DMPLGUI performance on numeric variable
 ## 7.2 Hydroxymethylation Analysis
