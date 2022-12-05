@@ -1,4 +1,7 @@
 # 1. Loading Data
+## 1.1 the current working directory should have all .idat files and a sample sheet (a .csv file).
+## 1.2 automatically filters out the SNPs.
+## 1.3 before filtering for low quality probes, EPIC will include 867,531 probes.
 # 2. Filtering Data
 # 3. Further quality control and exploratory analysis
 # 4. Normalization
