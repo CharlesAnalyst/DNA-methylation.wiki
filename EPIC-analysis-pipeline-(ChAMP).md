@@ -16,6 +16,10 @@
 ### 2.1.6 Sixth, ChAMP will filter out all probes located in chromosome X and Y.
 
 # 3. Further quality control and exploratory analysis
+## 3.1 mdsPlot (Multidimensional Scaling Plot):allows a visualization of the similarity of samples based on the top 1000 most variables probes amongst all samples.
+## 3.2 density plot: the beta distributions for each sample. Users may use this figure to find samples which deviate significantly from others and which may not be of good quality.
+## 3.3 dendrogram: the clustering plot for all samples.
+
 # 4. Normalization
 # 5. SVD plot
 # 6. Batch Effect Correction
